@@ -2,7 +2,7 @@
 
 Main purpose of nsynjs is to provide JavaScript developer with ability to switch from event-driven programming back to traditional for some pieces of logic. Nsynjs introduces layer of synchronous logic, that is executed in it's own event loop, has it's own stack and local variables.
 
-Almost any function can be executed synchronously via nsynjs engine by nsynjs.run method. Nsynjs will decompose each statement, expression, reference, etc and evaluate them piece by piece, the same way traditional JavaScript would do. The difference is in how function calls are handled.
+Almost any function can be executed synchronously via nsynjs engine by _nsynjs.run()_ method. Nsynjs will decompose each statement, expression, reference, etc and evaluate them piece by piece, the same way traditional JavaScript would do. The difference is in how function calls are handled.
 
 Traditional JavaScript can handle it in 2 ways:
 
