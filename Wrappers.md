@@ -1,7 +1,15 @@
 There are many functions out there that return results via callbacks. In order to use them in your nsynjs-executed code you just need to wrap them,
 so they would be able to post results of callback back to nsynjs, and resume execution of nsynjs engine.
 
-All nsynjs-aware wrapper should generally do following:
+> **Q: Wait, why would I need wrapper, if I already have promisified functions?**
+
+> A: Wrappers provide some extra functionality:
+
+> * ability to cleanup all pending callbacks in case if caller pseudo-thread is stopped externally via `ctx.stop()`
+
+> * ability to handle functions that trigger unknown number of callbacks (see [readline](https://github.com/amaksr/nsynjs/blob/master/examples/node-readline/index.js) example that uses [nodeReadline](https://github.com/amaksr/nsynjs/blob/master/wrappers/nodeReadline.js) wrapper).
+
+All nsynjs-aware wrappers should generally do following:
 - Accept reference to a current pseudo-thread as a parameter (e.g. *ctx*).
 - Call wrapped function
 - Return an object, and assign results of the callback to some properties of that object.
