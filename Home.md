@@ -1,6 +1,6 @@
 # Wiki of nsynjs - sequential JavaScript executor
 
-Nsynjs is alternative JavaScript execution engine that automatically suspends execution until promises are resolved, and callbacks are finished:
+Nsynjs is alternative JavaScript execution engine that automatically suspends execution until promises are resolved, and callbacks are finished, so you can write procedural code like this:
 
     var content = window.fetch(url).data.text().data;
                          ^               ^
