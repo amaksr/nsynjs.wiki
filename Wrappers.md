@@ -7,7 +7,9 @@ so they would be able to post results of callback back to nsynjs, and resume exe
 
 > * ability to cleanup all pending callbacks in case if caller pseudo-thread is stopped externally via `ctx.stop()`
 
-> * ability to handle functions that trigger unknown number of callbacks (see [readline](https://github.com/amaksr/nsynjs/blob/master/examples/node-readline/index.js) example that uses [nodeReadline](https://github.com/amaksr/nsynjs/blob/master/wrappers/nodeReadline.js) wrapper).
+> * ability to handle functions that trigger unknown number of callbacks (see [readline](https://github.com/amaksr/nsynjs/blob/master/examples/node-readline/index.js) example that uses [nodeReadline](https://github.com/amaksr/nsynjs/blob/master/wrappers/nodeReadline.js) wrapper),
+
+> * ability to return error instead of triggering exceptions.
 
 All nsynjs-aware wrappers should generally do following:
 - Accept reference to a current pseudo-thread as a parameter (e.g. *ctx*).
