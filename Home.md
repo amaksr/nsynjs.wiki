@@ -5,6 +5,7 @@ Nsynjs is alternative JavaScript execution engine that automatically suspends ex
     var content = window.fetch(url).data.text().data;
                          ^               ^
                          |               |
-                         |               +-- 2nd promise: wait and put result of 'resolve' into 'data'
+                         |               +-- 2nd promise: wait and put result
+                         |                   of 'resolve' into 'data'
                          |
                          +-- 1st promise: pause and put result into 'data'
