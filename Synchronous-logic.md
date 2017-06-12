@@ -21,3 +21,5 @@ or this:
 # Writing logic with wrappers
 
 Using wrappers in synchronous logic is similar to using promisified functions, except wrappers are not limited to use `data` property, and may return results via different properties of returned object.
+
+Wrapper functions are detected prior to function evaluation by checking if `nsynjsHasCallback` property of that function is set.
