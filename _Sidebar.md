@@ -1,0 +1,5 @@
+[Overview](https://github.com/amaksr/nsynjs/wiki/Overview)
+
+[Synchronous logic](https://github.com/amaksr/nsynjs/wiki/Synchronous-logic)
+
+[Wrappers](https://github.com/amaksr/nsynjs/wiki/Wrappers)
