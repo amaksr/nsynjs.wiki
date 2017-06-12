@@ -1,7 +1,7 @@
 There are many functions out there that return results via callbacks. In order to use them in your nsynjs-executed code you just need to wrap them,
 so they would be able to post results of callback back to nsynjs, and resume execution of nsynjs engine.
 
-> **Q: Wait, why would I need wrapper, if I already have promisified functions?**
+> **Q: Wait, why would I need wrappers, if I already have promisified functions?**
 
 > A: Wrappers provide some extra functionality:
 
